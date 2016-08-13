@@ -1,4 +1,4 @@
-This is a list of web pages with use isso as commenting system (alphabetically)  
+This is a list of web pages with isso used as commenting system (alphabetically)  
 Feel free to add yours to the list!
 
 * [BabyBichu](https://babybic.hu)
