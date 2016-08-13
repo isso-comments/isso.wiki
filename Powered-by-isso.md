@@ -1,5 +1,16 @@
 This is a list of web pages with use isso as commenting system (alphabetically)
+Feel free to add yours to the list!
 
 * [BabyBichu](https://babybic.hu)
-* [somenxavier](http://somenxavier.xyz)
+* [blag](http://avi.im/blag/)
+* [Hong Xu](https://www.topbug.net/)
+* [Jujens' blog](http://www.jujens.eu/)
+* [Lisakov](https://lisakov.com/blog/)
+* [mecker. mecker. mecker.](https://blog.posativ.org)
+* [noqqe.de](https://noqqe.de/)
+* [Pythonity Blog](http://blog.pythonity.com/)
+* [rolisz's site](https://rolisz.ro/)
 * [Semiversus](https://www.semiversus.com)
+* [somenxavier](http://somenxavier.xyz)
+* [SpF](https://sanspseudofix.fr/)
+* [srijan's blog](https://www.srijn.net)
