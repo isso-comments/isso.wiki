@@ -2,7 +2,6 @@
 
 Welcome to the __Isso__ wiki!  
 __Isso__ – Ich schrei sonst – is a lightweight commenting server written in Python and JavaScript. It aims to be a drop-in replacement for Disqus.  
-See [posativ.org/isso](https://posativ.org/isso) for more details.  
-
-<p align="center"><img src="https://camo.githubusercontent.com/237cabeb1e1ba756a9dc2577da5b6da5b5fb35bf/687474703a2f2f706f73617469762e6f72672f253745746d702f6973736f2d73616d706c652e706e67" alt="Isso in Action" data-canonical-src="http://posativ.org/%7Etmp/isso-sample.png" style="max-width:100%;">
-</p>
+See [posativ.org/isso](https://posativ.org/isso) for more details about installation.  
+Click on [Powered by isso](https://github.com/posativ/isso/wiki/Powered-by-isso) for examples of isso.
+Click on [Tips & tricks](https://github.com/posativ/isso/wiki/Tips-&-tricks)
