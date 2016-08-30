@@ -6,6 +6,7 @@ Feel free to add yours to the list!
 * [Hong Xu](https://www.topbug.net/)
 * [Jujens' blog](http://www.jujens.eu/)
 * [Lisakov](https://lisakov.com/blog/)
+* [mdosch](https://blog.mdosch.de)
 * [mecker. mecker. mecker.](https://blog.posativ.org)
 * [noqqe.de](https://noqqe.de/)
 * [Pythonity Blog](http://blog.pythonity.com/)
