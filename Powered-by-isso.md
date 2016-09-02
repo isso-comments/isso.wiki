@@ -3,7 +3,6 @@ Feel free to add yours to the list!
 
 * [BabyBichu](https://babybic.hu)
 * [blag](http://avi.im/blag/)
-* [Hong Xu](https://www.topbug.net/)
 * [Jujens' blog](http://www.jujens.eu/)
 * [Lisakov](https://lisakov.com/blog/)
 * [mdosch](https://blog.mdosch.de)
