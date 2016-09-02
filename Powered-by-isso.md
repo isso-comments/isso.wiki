@@ -3,8 +3,10 @@ Feel free to add yours to the list!
 
 * [BabyBichu](https://babybic.hu)
 * [blag](http://avi.im/blag/)
+* [Bruno Parmentier](https://www.brunoparmentier.be/blog/)
 * [dennogumi.org](https://www.dennogumi.org/)
 * [Hackriculture](https://hackriculture.fr/)
+* [hiob](https://hiob.fr)
 * [Jean Champémont](https://blog.jeanchampemont.com/)
 * [Jujens' blog](http://www.jujens.eu/)
 * [Lisakov](https://lisakov.com/blog/)
@@ -20,4 +22,5 @@ Feel free to add yours to the list!
 * [SpF](https://sanspseudofix.fr/)
 * [srijan's blog](https://www.srijn.net)
 * [sysadmin stuff](https://fralef.me/)
+* [tobrunet.ch Techblog](https://tobrunet.ch/)
 * [YapBreak](https://www.yapbreak.fr/)
