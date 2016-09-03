@@ -20,6 +20,7 @@ Feel free to add yours to the list!
 * [Raspberry Blog](http://raspberry-blog.de/)
 * [rolisz's site](https://rolisz.ro/)
 * [Semiversus](https://www.semiversus.com)
+* [sinsitio.tk](https://sinsitio.tk/)
 * [Slowb.ro's Blog](https://blog.slowb.ro/)
 * [Snorre Input/Output](https://snorre.io/)
 * [somenxavier](http://somenxavier.xyz)
@@ -28,3 +29,4 @@ Feel free to add yours to the list!
 * [sysadmin stuff](https://fralef.me/)
 * [tobrunet.ch Techblog](https://tobrunet.ch/)
 * [YapBreak](https://www.yapbreak.fr/)
+* [( ^_^)/vejipe's life~](http://vjordan.info/log/me/)
