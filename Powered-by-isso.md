@@ -3,6 +3,7 @@ Feel free to add yours to the list!
 
 * [BabyBichu](https://babybic.hu)
 * [blag](http://avi.im/blag/)
+* [blog.mdosch.de](https://blog.mdosch.de/)
 * [blogordon](https://gordon.re/)
 * [Bruno Parmentier](https://www.brunoparmentier.be/blog/)
 * [dennogumi.org](https://www.dennogumi.org/)
@@ -10,6 +11,7 @@ Feel free to add yours to the list!
 * [hiob](https://hiob.fr)
 * [Jean Champémont](https://blog.jeanchampemont.com/)
 * [Jujens' blog](http://www.jujens.eu/)
+* [Le blog de Passionaqua.Web](http://blog.passionaqua.me/)
 * [Lisakov](https://lisakov.com/blog/)
 * [mdosch](https://blog.mdosch.de)
 * [mecker. mecker. mecker.](https://blog.posativ.org)
@@ -28,5 +30,6 @@ Feel free to add yours to the list!
 * [srijan's blog](https://www.srijn.net)
 * [sysadmin stuff](https://fralef.me/)
 * [tobrunet.ch Techblog](https://tobrunet.ch/)
+* [vorba.ch](https://vorba.ch/)
 * [YapBreak](https://www.yapbreak.fr/)
 * [( ^_^)/vejipe's life~](http://vjordan.info/log/me/)
