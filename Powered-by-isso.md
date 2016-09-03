@@ -3,7 +3,6 @@ Feel free to add yours to the list!
 
 * [BabyBichu](https://babybic.hu)
 * [blag](http://avi.im/blag/)
-* [blog.mdosch.de](https://blog.mdosch.de/)
 * [blogordon](https://gordon.re/)
 * [Bruno Parmentier](https://www.brunoparmentier.be/blog/)
 * [dennogumi.org](https://www.dennogumi.org/)
