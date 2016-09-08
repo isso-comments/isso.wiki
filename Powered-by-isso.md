@@ -1,7 +1,6 @@
 This is a list of web pages with isso used as commenting system (alphabetically)  
 Feel free to add yours to the list!
 
-* [BabyBichu](https://babybic.hu)
 * [blag](http://avi.im/blag/)
 * [blogordon](https://gordon.re/)
 * [Bruno Parmentier](https://www.brunoparmentier.be/blog/)
@@ -31,4 +30,5 @@ Feel free to add yours to the list!
 * [tobrunet.ch Techblog](https://tobrunet.ch/)
 * [vorba.ch](https://vorba.ch/)
 * [YapBreak](https://www.yapbreak.fr/)
+* [Yum Things](https://snorl.ax/)
 * [( ^_^)/vejipe's life~](http://vjordan.info/log/me/)
