@@ -15,6 +15,7 @@ Feel free to add yours to the list!
 * [mecker. mecker. mecker.](https://blog.posativ.org)
 * [niebegeg.net](https://niebegeg.net/)
 * [noqqe.de](https://noqqe.de/)
+* [Of cabbages and kings](https://www.cabbages-and-kings.net/)
 * [postblue](https://postblue.info/)
 * [Pythonity Blog](http://blog.pythonity.com/)
 * [Raspberry Blog](http://raspberry-blog.de/)
