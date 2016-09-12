@@ -1,10 +1,12 @@
 This is a list of web pages with isso used as commenting system (alphabetically)  
 Feel free to add yours to the list!
 
+* [atmarama.net](https://www.atmarama.net/)
 * [blag](http://avi.im/blag/)
 * [blogordon](https://gordon.re/)
 * [Bruno Parmentier](https://www.brunoparmentier.be/blog/)
 * [dennogumi.org](https://www.dennogumi.org/)
+* [François-Xavier Aguessy](https://fxaguessy.fr/)
 * [Hackriculture](https://hackriculture.fr/)
 * [hiob](https://hiob.fr)
 * [Jean Champémont](https://blog.jeanchampemont.com/)
