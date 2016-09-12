@@ -28,6 +28,7 @@ Feel free to add yours to the list!
 * [SpF](https://sanspseudofix.fr/)
 * [srijan's blog](https://www.srijn.net)
 * [sysadmin stuff](https://fralef.me/)
+* [tasmo[rocks~]](http://tasmo.rocks/)
 * [tobrunet.ch Techblog](https://tobrunet.ch/)
 * [vorba.ch](https://vorba.ch/)
 * [Wonderfall](https://wonderfall.xyz/)
