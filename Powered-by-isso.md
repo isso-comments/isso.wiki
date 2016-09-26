@@ -32,6 +32,7 @@ Feel free to add yours to the list!
 * [srijan's blog](https://www.srijn.net)
 * [sysadmin stuff](https://fralef.me/)
 * [tasmo[rocks~]](http://tasmo.rocks/)
+* [This hurts my brain](https://this.hurtsmybra.in/)
 * [tobrunet.ch Techblog](https://tobrunet.ch/)
 * [Un escargot à Manhattan](http://vie.jill-jenn.net/)
 * [vorba.ch](https://vorba.ch/)
