@@ -11,6 +11,7 @@ Feel free to add yours to the list!
 * [hiob](https://hiob.fr)
 * [Jean Champémont](https://blog.jeanchampemont.com/)
 * [Jujens' blog](http://www.jujens.eu/)
+* [Lax Way](https://snorl.ax/)
 * [Le blog de Passionaqua.Web](http://blog.passionaqua.me/)
 * [Le PGCD](https://fr.matlink.fr/)
 * [Lisakov](https://lisakov.com/blog/)
@@ -39,5 +40,4 @@ Feel free to add yours to the list!
 * [vorba.ch](https://vorba.ch/)
 * [Wonderfall](https://wonderfall.xyz/)
 * [YapBreak](https://www.yapbreak.fr/)
-* [Yummy Way](https://snorl.ax/)
 * [( ^_^)/vejipe's life~](http://vjordan.info/log/me/)
