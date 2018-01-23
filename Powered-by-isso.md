@@ -25,7 +25,7 @@ Feel free to add yours to the list!
 * [rolisz's site](https://rolisz.ro/)
 * [Semiversus](https://www.semiversus.com)
 * [Showfom's Blog](https://sb.sb/)
-* [Sim's Server](https://snorl.ax/)
+* [Simupter](https://snorl.ax/)
 * [sinsitio.tk](https://sinsitio.tk/)
 * [Slowb.ro's Blog](https://blog.slowb.ro/)
 * [Snorre Input/Output](https://snorre.io/)
