@@ -5,6 +5,7 @@ Feel free to add yours to the list!
 * [blag](http://avi.im/blag/)
 * [blogordon](https://gordon.re/)
 * [Bruno Parmentier](https://www.brunoparmentier.be/blog/)
+* [Cómete el Mundo](https://cometeelmundo.net)
 * [dennogumi.org](https://www.dennogumi.org/)
 * [François-Xavier Aguessy](https://fxaguessy.fr/)
 * [Hackriculture](https://hackriculture.fr/)
