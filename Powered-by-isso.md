@@ -14,7 +14,7 @@ Feel free to add yours to the list!
 * [Jujens' blog](http://www.jujens.eu/)
 * [Le blog de Passionaqua.Web](http://blog.passionaqua.me/)
 * [Le PGCD](https://fr.matlink.fr/)
-* [Lisakov](https://lisakov.com/blog/)
+* [Lisakov](https://lisakov.com/en/blog/)
 * [mdosch](https://blog.mdosch.de)
 * [mecker. mecker. mecker.](https://blog.posativ.org)
 * [niebegeg.net](https://niebegeg.net/)
