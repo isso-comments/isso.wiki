@@ -20,6 +20,7 @@ Feel free to add yours to the list!
 * [niebegeg.net](https://niebegeg.net/)
 * [noqqe.de](https://noqqe.de/)
 * [Of cabbages and kings](https://www.cabbages-and-kings.net/)
+* [Pofilo.fr](https://www.pofilo.fr/)
 * [postblue](https://postblue.info/)
 * [Pythonity Blog](http://blog.pythonity.com/)
 * [Raspberry Blog](http://raspberry-blog.de/)
