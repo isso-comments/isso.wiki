@@ -26,6 +26,7 @@ Feel free to add yours to the list!
 * [Raspberry Blog](http://raspberry-blog.de/)
 * [rolisz's site](https://rolisz.ro/)
 * [Semiversus](https://www.semiversus.com)
+* [Shaun Ewing](https://shaun.net/)
 * [Showfom's Blog](https://sb.sb/)
 * [Simupter](https://snorl.ax/)
 * [sinsitio.tk](https://sinsitio.tk/)
