@@ -44,4 +44,4 @@ Feel free to add yours to the list!
 * [Wonderfall](https://wonderfall.xyz/)
 * [YapBreak](https://www.yapbreak.fr/)
 * [( ^_^)/vejipe's life~](http://vjordan.info/log/me/)
-* [Weishu'Notes](http://weishu.me/)
+* [Weishu's Notes](http://weishu.me/)
