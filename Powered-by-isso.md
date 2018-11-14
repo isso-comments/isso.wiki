@@ -16,6 +16,7 @@ Feel free to add yours to the list!
 * [Le blog de Passionaqua.Web](http://blog.passionaqua.me/)
 * [Le PGCD](https://fr.matlink.fr/)
 * [Lisakov](https://lisakov.com/en/blog/)
+* [LowEntropy](https://lowentropy.me/)
 * [mdosch](https://blog.mdosch.de)
 * [mecker. mecker. mecker.](https://blog.posativ.org)
 * [niebegeg.net](https://niebegeg.net/)
