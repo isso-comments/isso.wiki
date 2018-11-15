@@ -12,6 +12,7 @@ Feel free to add yours to the list!
 * [Hackriculture](https://hackriculture.fr/)
 * [hiob](https://hiob.fr)
 * [Jean Champémont](https://blog.jeanchampemont.com/)
+* [Jelmer Vernooĳ](https://www.jelmer.uk/)
 * [Jujens' blog](http://www.jujens.eu/)
 * [Le blog de Passionaqua.Web](http://blog.passionaqua.me/)
 * [Le PGCD](https://fr.matlink.fr/)
