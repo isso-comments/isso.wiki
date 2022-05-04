@@ -1,5 +1,5 @@
 This is a list of web pages with isso used as commenting system (alphabetically)  
-Feel free to add yours to the list!
+**Feel free to add yours to the list!**
 
 * [angristan.xyz](https://angristan.xyz/)
 * [atmarama.net](https://www.atmarama.net/)
